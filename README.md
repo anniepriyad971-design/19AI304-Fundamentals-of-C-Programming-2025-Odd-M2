@@ -5,7 +5,7 @@
 # Ex.No:6
   Build a C program to input a student’s marks in three subjects (Math, Science, and English). Calculate the average marks and determine the grade using nested if-else statements with safe floating-point comparisons based on the following grading criteria:
     
-  A: 90 and above
+A: 9  0 and above
   
   B: 75 to 89.99
   
@@ -87,8 +87,48 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 6: 
   Stop
 
-# Program:
-# Output:
+# Program:#include <stdio.h>
+
+#define EPSILON 1e-6f
+
+int main() {
+    float math, science, english, average;
+
+    // Input marks for the three subjects
+    printf("Enter marks for Math: ");
+    scanf("%f", &math);
+
+    printf("Enter marks for Science: ");
+    scanf("%f", &science);
+
+    printf("Enter marks for English: ");
+    scanf("%f", &english);
+
+    // Calculate average using float division
+    average = (math + science + english) / 3.0f;
+
+    // Display average up to two decimal places
+    printf("\nAverage Marks: %.2f\n", average);
+
+    // Determine grade using nested if-else with safe floating-point comparisons
+    if (average >= 90.0f - EPSILON) {
+        printf("Grade: A\n");
+    } else {
+        if (average >= 75.0f - EPSILON) {
+            printf("Grade: B\n");
+        } else {
+            if (average >= 50.0f - EPSILON) {
+                printf("Grade: C\n");
+            } else {
+                printf("Grade: F\n");
+            }
+        }
+    }
+
+    return 0;
+}
+# Output:<img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/b02b452e-b16a-449b-a8b2-a98a1244c181" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
