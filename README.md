@@ -55,8 +55,48 @@
   Else, print Grade F.
 ### Step 11:
   Stop
-# Program:
-# Output:
+# Program:#include <stdio.h>
+
+#define EPSILON 1e-6f
+
+int main() {
+    float math, science, english, average;
+
+    // Input marks for the three subjects
+    printf("Enter marks for Math: ");
+    scanf("%f", &math);
+
+    printf("Enter marks for Science: ");
+    scanf("%f", &science);
+
+    printf("Enter marks for English: ");
+    scanf("%f", &english);
+
+    // Calculate average using float division
+    average = (math + science + english) / 3.0f;
+
+    // Display average up to two decimal places
+    printf("\nAverage Marks: %.2f\n", average);
+
+    // Determine grade using nested if-else with safe floating-point comparisons
+    if (average >= 90.0f - EPSILON) {
+        printf("Grade: A\n");
+    } else {
+        if (average >= 75.0f - EPSILON) {
+            printf("Grade: B\n");
+        } else {
+            if (average >= 50.0f - EPSILON) {
+                printf("Grade: C\n");
+            } else {
+                printf("Grade: F\n");
+            }
+        }
+    }
+
+    return 0;
+}
+# Output:<img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/d1ef8ddf-5a76-4c53-9dc8-fc6a24b4f175" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -87,8 +127,48 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 6: 
   Stop
 
-# Program:
-# Output:
+# Program:#include <stdio.h>
+
+#define EPSILON 1e-6f
+
+int main() {
+    float math, science, english, average;
+
+    // Input marks for the three subjects
+    printf("Enter marks for Math: ");
+    scanf("%f", &math);
+
+    printf("Enter marks for Science: ");
+    scanf("%f", &science);
+
+    printf("Enter marks for English: ");
+    scanf("%f", &english);
+
+    // Calculate average using float division
+    average = (math + science + english) / 3.0f;
+
+    // Display average up to two decimal places
+    printf("\nAverage Marks: %.2f\n", average);
+
+    // Determine grade using nested if-else with safe floating-point comparisons
+    if (average >= 90.0f - EPSILON) {
+        printf("Grade: A\n");
+    } else {
+        if (average >= 75.0f - EPSILON) {
+            printf("Grade: B\n");
+        } else {
+            if (average >= 50.0f - EPSILON) {
+                printf("Grade: C\n");
+            } else {
+                printf("Grade: F\n");
+            }
+        }
+    }
+
+    return 0;
+}
+# Output:<img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/d227dcdc-34db-49a4-ad72-38ce3f95da18" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -130,8 +210,48 @@ Thus, the program was implemented and executed successfully, and the required ou
   Else, print that the number is not prime.
 ### Step 7:   
   Stop
-# Program:
-# Output:
+# Program:#include <stdio.h>
+
+#define EPSILON 1e-6f
+
+int main() {
+    float math, science, english, average;
+
+    // Input marks for the three subjects
+    printf("Enter marks for Math: ");
+    scanf("%f", &math);
+
+    printf("Enter marks for Science: ");
+    scanf("%f", &science);
+
+    printf("Enter marks for English: ");
+    scanf("%f", &english);
+
+    // Calculate average using float division
+    average = (math + science + english) / 3.0f;
+
+    // Display average up to two decimal places
+    printf("\nAverage Marks: %.2f\n", average);
+
+    // Determine grade using nested if-else with safe floating-point comparisons
+    if (average >= 90.0f - EPSILON) {
+        printf("Grade: A\n");
+    } else {
+        if (average >= 75.0f - EPSILON) {
+            printf("Grade: B\n");
+        } else {
+            if (average >= 50.0f - EPSILON) {
+                printf("Grade: C\n");
+            } else {
+                printf("Grade: F\n");
+            }
+        }
+    }
+
+    return 0;
+}
+# Output:<img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/ec9e4e07-a9ad-498c-84e3-98e838de90bb" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -178,8 +298,48 @@ Thus, the program was implemented and executed successfully, and the required ou
   Increase i and repeat Step 6.
 ### Step 8:   
   Stop
-# Program:
-# Output:
+# Program:#include <stdio.h>
+
+#define EPSILON 1e-6f
+
+int main() {
+    float math, science, english, average;
+
+    // Input marks for the three subjects
+    printf("Enter marks for Math: ");
+    scanf("%f", &math);
+
+    printf("Enter marks for Science: ");
+    scanf("%f", &science);
+
+    printf("Enter marks for English: ");
+    scanf("%f", &english);
+
+    // Calculate average using float division
+    average = (math + science + english) / 3.0f;
+
+    // Display average up to two decimal places
+    printf("\nAverage Marks: %.2f\n", average);
+
+    // Determine grade using nested if-else with safe floating-point comparisons
+    if (average >= 90.0f - EPSILON) {
+        printf("Grade: A\n");
+    } else {
+        if (average >= 75.0f - EPSILON) {
+            printf("Grade: B\n");
+        } else {
+            if (average >= 50.0f - EPSILON) {
+                printf("Grade: C\n");
+            } else {
+                printf("Grade: F\n");
+            }
+        }
+    }
+
+    return 0;
+}
+# Output:<img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/9b067f92-3b34-487a-9df4-a9b6b28efdf1" />
+
 # Result: 
   Thus, the program was implemented and executed successfully, and the required output was obtained.
 
